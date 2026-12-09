@@ -1,0 +1,1 @@
+// Validasi ringan di browser; stok dan harga tetap divalidasi ulang oleh PHP.

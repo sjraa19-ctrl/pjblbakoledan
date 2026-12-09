@@ -1,0 +1,3 @@
+</main><footer class="footer"><div><h3>BAKOL EDAN</h3><p>Modal Nekat, Rasane Nikmat!</p><p>Camilan pisang dengan rasa yang bikin nagih.</p></div><div><h4>Navigasi</h4><a href="produk.php">Varian Rasa</a><a href="tentang.php">Tentang Kami</a><a href="contact.php">Contact</a></div><div><h4>Hubungi Kami</h4><p>WhatsApp: <?= e(setting($pdo,'store_whatsapp','08xxxxxxxxxx')) ?></p><p>Email: <?= e(setting($pdo,'store_email','admin@bakoledan.com')) ?></p></div><small>© <?= date('Y') ?> BAKOL EDAN — PJBL TEFA</small></footer>
+<script src="assets/js/script.js"></script><script src="assets/js/cart.js"></script>
+</body></html>

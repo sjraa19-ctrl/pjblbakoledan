@@ -1,0 +1,15 @@
+{
+  "name": "BAKOL EDAN",
+  "short_name": "BAKOL EDAN",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#fff8e9",
+  "theme_color": "#f2c64b",
+  "icons": [
+    {
+      "src": "assets/images/logo/logo-bakol-edan.jpg",
+      "sizes": "any",
+      "type": "image/jpeg"
+    }
+  ]
+}
